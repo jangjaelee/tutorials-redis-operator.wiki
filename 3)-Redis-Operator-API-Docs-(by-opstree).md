@@ -12,9 +12,9 @@
 
 > 이 문서는 Redis Operator API Spec 소스코드를 근거로 작성 되었습니다.
 >
->[https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/redis_types.go](https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/redis_types.go)
->[https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/rediscluster_types.go](https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/rediscluster_types.go)
->[https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/common_types.go](https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/common_types.go)
+>[https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/redis_types.go](https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/redis_types.go)<br>
+>[https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/rediscluster_types.go](https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/rediscluster_types.go)<br>
+>[https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/common_types.go](https://github.com/OT-CONTAINER-KIT/redis-operator/blob/master/api/v1beta1/common_types.go)<br>
 > 
 
 &nbsp;
