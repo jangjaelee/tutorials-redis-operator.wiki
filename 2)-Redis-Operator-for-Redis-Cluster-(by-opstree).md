@@ -893,7 +893,8 @@ $ kubectl patch pod/redis-cluster-leader-0 -n redis-system -p '{"spec":{"contain
 ```
 <br>
 ![cluster_master_down_2.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/cluster_master_down_2.png)
-[이미지 출처] http://redisgate.kr/redis/cluster/cluster_failover.php
+
+[이미지 출처] [http://redisgate.kr/redis/cluster/cluster_failover.php]([http://redisgate.kr/redis/cluster/cluster_failover.php])
 
 
 
