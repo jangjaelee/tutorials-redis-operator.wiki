@@ -21,7 +21,7 @@
 
 # Table of Contents
 - [**ExistingPasswordSecert**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#existingpasswordsecert)
-- [KubernetesConfig](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#KubernetesConfig)
+- [KubernetesConfig](https://github.com/jangjaelee/tutorials-redis-operator/wiki/\3)-Redis-Operator-API-Docs-(by-opstree\)\#KubernetesConfig)
 - [Redis](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#Redis)
 - [RedisCluster](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisCluster)
 - [RedisClusterList](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisClusterList)
