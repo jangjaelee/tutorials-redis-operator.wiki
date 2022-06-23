@@ -168,12 +168,14 @@ Redis Community에서 주로 사용 가능한 Redis Operator는 두개가 있으
         
         ![Redis-Operator_architecture_opstree.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/Redis-Operator_architecture_opstree.png)
         
+&nbsp;
 
 - **Redis Enterprise**
     - Redis Enterprise Operator - GitHub [[링크]](https://github.com/RedisLabs/redis-enterprise-k8s-docs), Doc [[링크]](https://docs.redis.com/latest/kubernetes/architecture/operator/)
         
         ![Redis-Operator_architecture_RedisLabs.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/Redis-Operator_architecture_RedisLabs.png)
         
+&nbsp;
 
 Kakao에서는 Kubernetes 위에 Redis Cluster를 구축하기 위한 kredis Operator 개발하여 사용하기도 합니다. 
 
