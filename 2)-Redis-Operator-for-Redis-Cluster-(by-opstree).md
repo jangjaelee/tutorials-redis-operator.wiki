@@ -891,6 +891,11 @@ redis-cluster-leader-2     2/2     Running   0             1h    172.16.78.67   
 ```bash
 $ kubectl patch pod/redis-cluster-leader-0 -n redis-system -p '{"spec":{"containers":[{"name": "redis-cluster-leader","image": "quay.io/opstree/redis:v6.2.9"}]}}'
 ```
+<br>
+![cluster_master_down_2.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/cluster_master_down_2.png)
+[이미지 출처] http://redisgate.kr/redis/cluster/cluster_failover.php
+
+
 
 image tag를 변경후 `1번 master node(redis-cluster-leader-0 pod)`의 상태가 ImagePullBackOff 상태로 변경되었습니다.
 
@@ -956,7 +961,7 @@ $ kubectl logs -f redis-cluster-follower-0 -n redis-system
 ```bash
 $ kubectl patch pod/redis-cluster-leader-0 -n redis-system -p '{"spec":{"containers":[{"name": "redis-cluster-leader","image": "quay.io/opstree/redis:v6.2.5"}]}}'
 ```
-
+cluster_master_down_2.png
  
 
 pod의 상태가 복원 되었는지 확인합니다. 잘 복원 되었네요.
