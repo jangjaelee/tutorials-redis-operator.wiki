@@ -56,6 +56,8 @@ Redis는 두 가지 데이터 공유 유형 replicaiton(mirroring 이라고도 �
 
 - Redis Cluster data sharding [[링크]](https://redis.io/docs/manual/scaling/#redis-cluster-data-sharding)
 
+&nbsp;
+
 ## Redis Sentinel vs Cluster
 
 ### Sentinel
@@ -73,6 +75,8 @@ Redis Cluster 없이 master-replica replication 구조로 사용될 때 사용�
 Redis v3.0부터 지원하는 기능으로 분할, 복제 및 노드 관리를 위한 Redis Cluster 솔루션 입니다.
 
 데이터를 자동으로 여러 개의 Redis node에 분할하여 저장하는 방법과 각 nodes의 데이터 복제를 수행하고 일부 노드가 다운되거나 통신지 단절되더라도 작업을 계속할 수 있는 가용성 및 접근 지속성을 제공합니다. 단 과반수의 master node가 죽는 경우는 Cluster 동작이 중단 됩니다.
+
+&nbsp;
 
 ## Redis Operation Mode
 
