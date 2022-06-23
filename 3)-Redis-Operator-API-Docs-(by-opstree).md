@@ -79,7 +79,7 @@ Redis is the Schema for the redis API and defines a Redis StatefulSet.
 
 <br>
 
-**RedisCluster**
+### RedisCluster
 
 RedisCluster is the Schema for the redisclusters API and defines a RedisCluster StatefulSet.
 
