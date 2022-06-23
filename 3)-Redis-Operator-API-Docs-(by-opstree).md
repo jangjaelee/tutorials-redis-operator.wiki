@@ -20,7 +20,7 @@
 &nbsp;
 
 # Table of Contents
-- [ExistingPasswordSecert](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-(by-opstree\)#existingpasswordsecert)
+- [**ExistingPasswordSecert**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-(by-opstree\)#existingpasswordsecert)
 - [KubernetesConfig](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#KubernetesConfig)
 - [Redis](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#Redis)
 - [RedisCluster](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisCluster)
@@ -79,7 +79,7 @@ Redis is the Schema for the redis API and defines a Redis StatefulSet.
 
 <br>
 
-### RedisCluster
+## RedisCluster
 
 RedisCluster is the Schema for the redisclusters API and defines a RedisCluster StatefulSet.
 
