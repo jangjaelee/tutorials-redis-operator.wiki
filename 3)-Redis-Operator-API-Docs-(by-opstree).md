@@ -25,6 +25,17 @@
 - Redis
 - RedisCluster
 - RedisClusterList
+- RedisClusterSpec
+- RedisConfig
+- RedisExporter
+- RedisFollower
+- RedisLeader
+- RedisList
+- RedisPodDisruptionBudget
+- RedisSpec
+- Sidecar
+- Storage
+- TLSConfig
 
 <br>
 
