@@ -48,6 +48,8 @@ ExistingPasswordSecret is the struct to access the existing secret. [https://red
 | redisSecret | ExistingPasswordSecret is the struct to access the existing secret. https://redis.io/commands/auth/ | *ExistingPasswordSecret | false |
 | imagePullSecrets | An optional list of references to secrets in the same namespace to use for pulling redis images from registries see http://kubernetes.io/docs/user-guide/images#specifying-imagepullsecrets-on-a-pod | *[]corev1.LocalObjectReference | false |
 
+<br>
+
 ## Redis
 
 Redis is the Schema for the redis API and defines a Redis StatefulSet.
@@ -58,6 +60,8 @@ Redis is the Schema for the redis API and defines a Redis StatefulSet.
 | --- | --- | --- | --- |
 | metadata |  | metav1.ObjectMeta | false |
 | spec | Specification of the desired behavior of the Redis. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#spec-and-status | RedisSpec | true |
+
+<br>
 
 ## RedisCluster
 
@@ -70,6 +74,8 @@ RedisCluster is the Schema for the redisclusters API and defines a RedisCluster 
 | metadata |  | metav1.ObjectMeta | false |
 | spec | Specification of the desired behavior of the RedisCluster. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#spec-and-status | RedisClusterSpec | true |
 
+<br>
+
 ## RedisClusterList
 
 RedisClusterList contains a list of RedisCluster.
@@ -78,6 +84,8 @@ RedisClusterList contains a list of RedisCluster.
 | --- | --- | --- | --- |
 | metadata | Standard list metadata More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#metadata | metav1.ListMeta | false |
 | items | List of RedisClusterses | []*RedisCluster | true |
+
+<br>
 
 ## RedisClusterSpec
 
@@ -101,6 +109,8 @@ RedisClusterSpec defines the desired state of RedisCluster.
 | TLS | TLS Configuration for redis instances. | *TLSConfig | false |
 | sidecars | Sidecar for each Redis pods. | *[]Sidecar | false |
 
+<br>
+
 ## RedisConfig
 
 RedisConfig defines the external configuration of Redis.
@@ -110,6 +120,8 @@ RedisConfig defines the external configuration of Redis.
 | Field | Description | Scheme | Required |
 | --- | --- | --- | --- |
 | additionalRedisConfig | RedisConfig defines the external configuration of Redis. | *string | false |
+
+<br>
 
 ## RedisExporter
 
@@ -125,6 +137,8 @@ RedisExporter interface will have the information for redis exporter related stu
 | imagePullPolicy | Image pull policy. One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images#updating-images | corev1.PullPolicy | true |
 | env | EnvVar represents an environment variable present in a Container. | *[]corev1.EnvVar | false |
 
+<br>
+
 ## RedisFollower
 
 ***appears in : `RedisClusterSpec`***
@@ -137,6 +151,8 @@ RedisExporter interface will have the information for redis exporter related stu
 | pdb | RedisPodDisruptionBudget configure a PodDisruptionBudget on the resource (leader/follower). | *RedisPodDisruptionBudget | false |
 | readinessProbe | Periodic probe of container service readiness. Container will be removed from service endpoints if the probe fails. | *corev1.Probe | false |
 | livenessProbe | Periodic probe of container liveness. Container will be restarted if the probe fails. | *corev1.Probe | false |
+
+<br>
 
 ## RedisLeader
 
@@ -151,6 +167,8 @@ RedisExporter interface will have the information for redis exporter related stu
 | readinessProbe | Periodic probe of container service readiness. Container will be removed from service endpoints if the probe fails. | *corev1.Probe | false |
 | livenessProbe | Periodic probe of container liveness. Container will be restarted if the probe fails. | *corev1.Probe | false |
 
+<br>
+
 ## RedisList
 
 RedisList contains a list of Redis.
@@ -159,6 +177,8 @@ RedisList contains a list of Redis.
 | --- | --- | --- | --- |
 | metadata | Standard list metadata More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#metadata | metav1.ListMeta | false |
 | items | List of Redises | []*Redis | true |
+
+<br>
 
 ## RedisPodDisruptionBudget
 
@@ -171,6 +191,8 @@ Pods do not disappear until someone (a person or a controller) destroys them, or
 | enabled | Enable this if you are using https://kubernetes.io/docs/concepts/workloads/pods/disruptions/ | bool | false |
 | minAvailable | An eviction is allowed if at least "minAvailable" pods selected by "selector" will still be available after the eviction, i.e. even in the absence of the evicted pod. | *int32 | false |
 | maxUnavailable | An eviction is allowed if at most "maxUnavailable" pods selected by "selector" are unavailable after the eviction, i.e. even in absence of the evicted pod. | *int32 | false |
+
+<br>
 
 ## RedisSpec
 
@@ -194,6 +216,8 @@ RedisSpec defines the desired state of Redis.
 | livenessProbe | Periodic probe of container liveness. Container will be restarted if the probe fails. | *corev1.Probe | false |
 | sidecars | Sidecar for each Redis pods. | *[]Sidecar | false |
 
+<br>
+
 ## Sidecar
 
 Sidecar for each Redis pods.
@@ -208,6 +232,8 @@ Sidecar for each Redis pods.
 | imagePullPolicy | Image pull policy. One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images#updating-images | corev1.PullPolicy | true |
 | env | EnvVar represents an environment variable present in a Container. | *[]corev1.EnvVar | false |
 
+<br>
+
 ## Storage
 
 Storage is the inteface to add pvc and pv support in redis.
@@ -217,6 +243,8 @@ Storage is the inteface to add pvc and pv support in redis.
 | Field | Description | Scheme | Required |
 | --- | --- | --- | --- |
 | volumeClaimTemplate | A PVC spec to be used by the Redis and RedisCluster StatefulSets. | corev1.PersistentVolumeClaim | true |
+
+<br>
 
 ## TLSConfig
 
