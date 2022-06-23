@@ -11,6 +11,6 @@
 &nbsp;
 
 ## Agenda
-### [**1) Introduction to Redis / Redis Operator**](https://github.com/jangjaelee/tutorials-prometheus/wiki/1\)-Introduction-to-Prometheus)
+### [**1) Introduction to Redis / Redis Operator**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/1\)-Introduction-to-Redis---Redis-Operator)
 ### [**2) Installing Prometheus on Kubernetes**](https://github.com/jangjaelee/tutorials-prometheus/wiki/2\)-Installing-Prometheus-on-Kubernetes)
 ### [**3) Prometheus Operator for Beginner**]
