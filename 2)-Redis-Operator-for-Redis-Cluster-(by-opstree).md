@@ -891,10 +891,10 @@ redis-cluster-leader-2     2/2     Running   0             1h    172.16.78.67   
 ```bash
 $ kubectl patch pod/redis-cluster-leader-0 -n redis-system -p '{"spec":{"containers":[{"name": "redis-cluster-leader","image": "quay.io/opstree/redis:v6.2.9"}]}}'
 ```
-<br>
+
 ![cluster_master_down_2.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/cluster_master_down_2.png)
 
-[이미지 출처] [http://redisgate.kr/redis/cluster/cluster_failover.php]([http://redisgate.kr/redis/cluster/cluster_failover.php])
+[이미지 출처] [http://redisgate.kr/redis/cluster/cluster_failover.php](http://redisgate.kr/redis/cluster/cluster_failover.php)
 
 
 
