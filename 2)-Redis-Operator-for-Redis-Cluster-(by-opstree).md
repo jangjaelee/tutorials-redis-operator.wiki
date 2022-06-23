@@ -155,6 +155,8 @@ replicaset.apps/redis-operator-78c6c95b78                redis-operator  18s
 lease.coordination.k8s.io/6cab913b.redis.opstreelabs.in  redis-operator  9s
 ```
 
+&nbsp;
+
 ## Step 2. Deploy Redis and Configuration
 
 이번 단계에서는 Redis를 배포하고 CR의 구성을 한번 살펴 보겠습니다.
