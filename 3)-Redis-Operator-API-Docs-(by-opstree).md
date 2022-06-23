@@ -20,22 +20,22 @@
 &nbsp;
 
 # Table of Contents
-[**ExistingPasswordSecert**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-\(by-opstree\)#existingpasswordsecert)
-- [KubernetesConfig](https://github.com/jangjaelee/tutorials-redis-operator/wiki/\3)-Redis-Operator-API-Docs-(by-opstree\)\#KubernetesConfig)
-- [Redis](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#Redis)
-- [RedisCluster](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisCluster)
-- [RedisClusterList](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisClusterList)
-- [RedisClusterSpec](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisClusterSpec)
-- [RedisConfig](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisConfig)
-- [RedisExporter](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisExporter)
-- [RedisFollower](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisFollower)
-- [RedisLeader](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisLeader)
-- [RedisList](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisPodDisruptionBudget)
-- [RedisPodDisruptionBudget](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisPodDisruptionBudget)
-- [RedisSpec](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#RedisSpec)
-- [Sidecar](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#Sidecar)
-- [Storage](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#Storage)
-- [TLSConfig](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3)-Redis-Operator-API-Docs-(by-opstree)#TLSConfig)
+- [**ExistingPasswordSecert**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-\(by-opstree\)#existingpasswordsecert)
+- [**KubernetesConfig**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#KubernetesConfig)
+- [**Redis**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#Redis)
+- [**RedisCluster**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisCluster)
+- [**RedisClusterList**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisClusterList)
+- [**RedisClusterSpec**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisClusterSpec)
+- [**RedisConfig**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisConfig)
+- [**RedisExporter**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisExporter)
+- [**RedisFollower**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisFollower)
+- [**RedisLeader**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisLeader)
+- [**RedisList**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisPodDisruptionBudget)
+- [**RedisPodDisruptionBudget**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisPodDisruptionBudget)
+- [**RedisSpec**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#RedisSpec)
+- [**Sidecar**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#Sidecar)
+- [**Storage**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#Storage)
+- [**TLSConfig**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/3\)-Redis-Operator-API-Docs-](by-opstree\)#TLSConfig)
 
 <br>
 
