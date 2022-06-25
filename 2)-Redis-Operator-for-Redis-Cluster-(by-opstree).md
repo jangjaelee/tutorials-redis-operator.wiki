@@ -161,7 +161,7 @@ lease.coordination.k8s.io/6cab913b.redis.opstreelabs.in  redis-operator  9s
 
 이번 단계에서는 Redis를 배포하고 CR의 구성을 한번 살펴 보겠습니다.
 
-설치에 앞서 Redis 내에서 password 기발 인증을 사용하려는 경우 `secret`을 사용하여 사용할 수 있으며,  `secret`의 기본 이름은 `redis-secret` 이며, key 이름은 `password` 입니다. 그리고 helm chart를 사용한다면 override도 가능합니다.
+설치에 앞서 Redis 내에서 password 기반 인증을 사용하려는 경우 `secret`을 사용하여 사용할 수 있으며,  `secret`의 기본 이름은 `redis-secret` 이며, key 이름은 `password` 입니다. 그리고 helm chart를 사용한다면 override도 가능합니다.
 
 redis auth를 위한 `secret` object를 생성 합니다.
 
