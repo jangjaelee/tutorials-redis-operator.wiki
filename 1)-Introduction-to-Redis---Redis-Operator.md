@@ -8,7 +8,7 @@
 
 # What is Redis?
 
-Redis(Remote Dictionary System)는 모든 데이터를 디스크를 거치지 않고 메모리(in-memory)로 불러와서 처리하며, 메모리 기반의 key-value 구조의 비정형 데이터(unstructured data)를 저장하고 관리하기 위한 오픈 소스 기반의 비구조화 쿼리 언어(NoSQL)을 지원하는 비관계형 데이터베이스 관리 시스템(DBMS)입니다.
+Redis(Remote Dictionary System)는 모든 데이터를 디스크를 거치지 않고 메모리(in-memory)로 불러와서 처리하며, 메모리 기반의 key-value 구조의 비정형 데이터(unstructured data)를 저장하고 관리하기 위한 오픈 소스 기반의 비구조화 쿼리 언어(NoSQL)을 지원하는 비관계형 데이터베이스 관리 시스템(non-RDBMS)입니다.
 
 또한, Redis는 in-memory 데이터 저장소는 database, cache, message broker 그리고 streaming engie으로 사용되고 있습니다.
 
