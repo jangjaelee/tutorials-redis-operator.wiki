@@ -484,7 +484,7 @@ $ helm upgrade redis-cluster ot-helm/redis-cluster \
 --set externalService.annotation."metallb\.universe\.tf/address-pool"="default"
 ```
 
-`externalService.annotation`에는 external LoadBalancer를 명시하는 부분으로 사용하는 LoadBalancer를 확인후 적절하게 기재하여 사용하시기 바랍니다. 필자는 MeablLb를 사용 하고 있습니다.
+`externalService.annotation`에는 external LoadBalancer를 명시하는 부분으로 사용하는 LoadBalancer를 확인후 적절하게 기재하여 사용하시기 바랍니다. 필자는 MetalLB를 사용 하고 있습니다.
 
 `service` object 이름은 StatefulSets 이름을 prefix로 사용하여 `<statefulset name>-external-service` 와 같이 생성 됩니다.
 
