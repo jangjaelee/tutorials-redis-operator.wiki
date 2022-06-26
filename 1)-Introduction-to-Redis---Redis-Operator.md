@@ -179,7 +179,7 @@ Redis Community에서 주로 사용 가능한 Redis Operator는 두개가 있으
 
 Kakao에서는 Kubernetes 위에 Redis Cluster를 구축하기 위한 kredis Operator 개발하여 사용하기도 합니다. 
 
-- Kakao가 Kubernetes에 Redis Cluster를 Operator를 개발하여 구축한 사례 [[링크]](https://tech.kakao.com/2022/02/09/k8s-redis/)
+- Kakao가 Kubernetes에 Redis Cluster를 Operator로 개발하여 구축한 사례 kredis [[링크]](https://tech.kakao.com/2022/02/09/k8s-redis/)
     - 데모 시연 동영상 - [https://tv.kakao.com/channel/3693125/cliplink/423589917](https://tv.kakao.com/channel/3693125/cliplink/423589917)
 
 오픈 소스 Redis Operator는 실제 각 제작사에서 Production 환경에서 사용하고 있다고 하지만 Production 환경에서 도입을 위해서는 충분한 테스트가 필요하며 도입시 발생하는 책임과 배상에 대한 권리 및 의무는 사용자에게 있음을 알립니다.
