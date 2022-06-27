@@ -173,8 +173,8 @@ RedisSettings defines the specification of the redis cluster.
 https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-config.yaml | []string | false |
 | customCommandRenames | RedisCommandRename defines the specification of a "rename-command" configuration option. | []RedisCommandRename | false |
 | command | By default, redis and sentinel will be called with the basic command, giving the configuration file:
-- Redis: redis-server /redis/redis.conf
-- Sentinel: redis-server /redis/sentinel.conf --sentinel
+ Redis: redis-server /redis/redis.conf
+ Sentinel: redis-server /redis/sentinel.conf --sentinel
 More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-command.yaml | []string | false |
 | shutdownConfigMap | This behavior is configurable, creating a configmap and indicating to use it. More info:
 https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-shutdown.yaml | string | false |
