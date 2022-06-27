@@ -82,6 +82,8 @@ Redis Operator v1.1.1을 사용하여 배포되는 Redis의 기본 이미지 버
 - Redis v6.2.6 (default)
 - redis-exporter v1.33.0 (default)
 
+<br>
+
 ### Step 1.1. using YAML manifest
 
 제공되는 YAML manifest를 사용하여 Redis Operator를 설치하는 방법 입니다.
@@ -112,6 +114,8 @@ clusterrole.rbac.authorization.k8s.io/redisoperator created
 serviceaccount/redisoperator created
 ```
 
+<br>
+
 ### Step 1.2. using Helm chart
 
 Redis Operator를 좀더 쉽게 설치하기 위해 Helm chart를 제공하며 [values.yaml](https://github.com/OT-CONTAINER-KIT/helm-charts/blob/main/charts/redis-operator/values.yaml) 파일을 사용하여 사용자 정의할 수 있습니다.
@@ -134,6 +138,8 @@ $ sed -i 's/tag\: v1.1.0\-rc.1/tag\: v1.1.1/g' ./values.yaml
 # redis operator 배포
 $ helm install redis-operator redis-operator/redis-operator -n redis-operator --create-namespace -f values.yaml
 ```
+
+<br>
 
 ### Step 1.3. See installed objects
 
@@ -187,9 +193,13 @@ replicaset.apps/redis-operator-55f5cb586b            redis-operator  2m39s
 endpointslice.discovery.k8s.io/redis-operator-br4fx  redis-operator  2m39s
 ```
 
+&nbsp;
+
 ## Step 2. Deploy Redis and Configuration
 
 Redis Operator를 배포 하였으니 Kubernetes cluster 내에 `redisfailovers` CR(custom resource)을 사용하여 Redis Server instance(s)를 배포 해보겠습니다.
+
+<br>
 
 ### Step 2.1. RedisFailovers Component
 
@@ -201,6 +211,8 @@ Redis Operator를 배포 하였으니 Kubernetes cluster 내에 `redisfailovers`
 - `configmap/rfs-<NAME>`                :  Sentinel configmap
 - `deployment.apps/rfs-<NAME>`    :  Sentinel deployment
 - `service/rfs-<NAME>`                    :  Sentinel service
+
+<br>
 
 ### Step 2.2. Enabling Redis Auth
 
@@ -224,6 +236,8 @@ Data
 ====
 password:  13 bytes
 ```
+
+<br>
 
 ### Step 2.3. Deploy Redis instance(s)
 
