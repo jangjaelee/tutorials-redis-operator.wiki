@@ -169,10 +169,9 @@ RedisSettings defines the specification of the redis cluster.
 | imagePullSecrets | An optional list of references to secrets in the same namespace to use for pulling redis images from registries see http://kubernetes.io/docs/user-guide/images#specifying-imagepullsecrets-on-a-pod | []corev1.LocalObjectReference | false |
 | replicas | Total number of non-terminated pods targeted by this Redis statefulset (their labels match the selector). |  |  |
 | resources | Compute Resources required by this container. | corev1.ResourceRequirements | false |
-| customConfig | It is possible to configure both Redis and Sentinel. This is done with the customConfig option inside their spec. It is a list of configurations and their values. More info:
-https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-config.yaml | []string | false |
+| customConfig | It is possible to configure both Redis and Sentinel. This is done with the customConfig option inside their spec. It is a list of configurations and their values. More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-config.yaml | []string | false |
 | customCommandRenames | RedisCommandRename defines the specification of a "rename-command" configuration option. | []RedisCommandRename | false |
-| command | By default, redis and sentinel will be called with the basic command, giving the configuration file:
+| command | By default, redis and sentinel will be called with the basic command, giving the configuration file.
 More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-command.yaml | []string | false |
 | shutdownConfigMap | This behavior is configurable, creating a configmap and indicating to use it. More info:
 https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-shutdown.yaml | string | false |
@@ -185,8 +184,7 @@ https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/cu
 | nodeSelector | Define which Nodes the Pods are scheduled on. | map[string]string | false |
 | podAnnotations | By default, no pod annotations will be applied to Redis nor Sentinel pods. More info:
 https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-annotations.yaml | map[string]string | false |
-| serviceAnnotations | By default, no service annotations will be applied to the Redis nor Sentinel services. More info:
-https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-annotations.yaml | map[string]string | false |
+| serviceAnnotations | By default, no service annotations will be applied to the Redis nor Sentinel services. More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-annotations.yaml | map[string]string | false |
 | hostNetwork | Host networking requested for this pod. Use the host's network namespace. If this option is set, the ports that will be used must be specified. Default to false. | bool | false |
 | dnsPolicy | DNSPolicy defines how a pod's DNS will be configured. | corev1.DNSPolicy | false |
 | priorityClassName | Priority class assigned to the Pods. | string |  |
@@ -257,10 +255,7 @@ SentinelSettings defines the specification of the sentinel cluster.
 | resources | Compute Resources required by this container. | corev1.ResourceRequirements | false |
 | customConfig | It is possible to configure both Redis and Sentinel. This is done with the customConfig option inside their spec. It is a list of configurations and their values. More info:
 https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-config.yaml | []string | false |
-| command | By default, redis and sentinel will be called with the basic command, giving the configuration file:
-- Redis: redis-server /redis/redis.conf
-- Sentinel: redis-server /redis/sentinel.conf --sentinel
-More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-command.yaml | []string | false |
+| command | By default, redis and sentinel will be called with the basic command, giving the configuration file. More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-command.yaml | []string | false |
 | affinity | Affinity is a group of affinity scheduling rules. | *corev1.Affinity | false |
 | securityContext | SecurityContext holds pod-level security attributes and common container settings. This defaults to the default PodSecurityContext. | *corev1.PodSecurityContext | false |
 | containerSecurityContext | SecurityContext holds security configuration that will be applied to a container. Some fields are present in both SecurityContext and PodSecurityContext. When both are set, the values in SecurityContext take precedence. | *corev1.SecurityContext | false |
