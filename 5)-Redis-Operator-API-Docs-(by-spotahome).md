@@ -18,6 +18,20 @@
 &nbsp;
 
 # Table of Contents
+- [**AuthSettings (Auth)**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#authsettings-auth)
+- [**BootstrapSettings (BootstrapNode)**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#bootstrapsettings-bootstrapnode)
+- [**EmbddedObjectMetadata**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#embddedobjectmetadata)
+- [**EmbeddedPersistentVolumeClaim**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#embeddedpersistentvolumeclaim)
+- [**RedisCommandRename**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#rediscommandrename)
+- [**RedisExporter**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#redisexporter)
+- [**RedisFailover**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#redisfailover)
+- [**RedisFailoverList**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#redisfailoverlist)
+- [**RedisFailoverSpec**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#redisfailoverspec)
+- [**RedisSettings**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#redissettings)
+- [**RedisStorage**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#redisstorage)
+- [**SentinelConfigCopy**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#sentinelconfigcopy)
+- [**SentinelExporter**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#sentinelexporter)
+- [**SentinelSettings**](https://github.com/jangjaelee/tutorials-redis-operator/wiki/5\)-Redis-Operator-API-Docs-\(by-spotahome\)#sentinelsettings)
 
 <br>
 
