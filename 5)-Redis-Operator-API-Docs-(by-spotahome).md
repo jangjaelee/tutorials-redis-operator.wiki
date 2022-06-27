@@ -263,8 +263,7 @@ SentinelSettings defines the specification of the sentinel cluster.
 | hostNetwork | Host networking requested for this pod. Use the host's network namespace. If this option is set, the ports that will be used must be specified. Default to false. | bool | false |
 | dnsPolicy | DNSPolicy defines how a pod's DNS will be configured. | corev1.DNSPolicy | false |
 | priorityClassName | Priority class assigned to the Pods. | string |  |
-| serviceAccountName | In order to use a custom Kubernetes Service Account for Redis and/or Sentinel pods. Note:
-the operator doesn’t create referenced Service Account resource. | string | false |
+| serviceAccountName | In order to use a custom Kubernetes Service Account for Redis and/or Sentinel pods. Note: the operator doesn’t create referenced Service Account resource. | string | false |
 
 &nbsp;
 
