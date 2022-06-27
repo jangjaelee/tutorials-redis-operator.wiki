@@ -114,7 +114,7 @@ Master에서 데이터 읽기쓰기가 발생하면 비동기(asynchronous) 방�
 
 ### Redis Sentinel
 
-Replication(master-replica)와 유가하지만 Sentinel mode는 master node가 종료되면 replica가 자동으로 master로 선출하여 node를 승격시키고 자동 Failover를 진행합니다.
+Replication(master-replica)와 유사하지만 Sentinel mode는 master node가 종료되면 replica가 자동으로 master로 선출하여 node를 승격시키고 자동 Failover를 진행합니다.
 
 ![Redis_Sentinel.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/Redis_Sentinel.png)
 
