@@ -8,7 +8,7 @@
 
 # API Documentation
 
-이 문서는 사용자가 Redis Operator의 도입을 위한 API Types에 대해 소개합니다.
+이 문서는 개발자/운영자가 Redis Operator (by opstree)의 도입을 위한 API Types에 대해 소개합니다.
 
 > 이 문서는 Redis Operator API Spec 소스코드를 근거로 작성 되었습니다.
 >
