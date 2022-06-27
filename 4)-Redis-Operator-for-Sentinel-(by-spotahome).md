@@ -17,6 +17,7 @@ Cloud 및 Bare-metal 환경에서 모범 사례를 사용하여 Redis Cluster �
 - **Redis Sentinel**
     
     ![Redis_Sentinel-02.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/Redis_Sentinel-02.png)
+    [이미지 출처] [http://intro2libsys.com/focused-redis-topics/day-two/ha-redis-sentinel](http://intro2libsys.com/focused-redis-topics/day-two/ha-redis-sentinel)
     
 
 &nbsp;
