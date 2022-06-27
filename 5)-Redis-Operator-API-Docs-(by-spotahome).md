@@ -31,6 +31,8 @@ AuthSettings contains settings about auth for redis instance.
 | --- | --- | --- | --- |
 | SecretPath | Name of the existing secret in Kubernetes. | string | true |
 
+<br>
+
 ## BootstrapSettings (BootstrapNode)
 
 To migrate off of a pre-existing Redis instance.
@@ -42,6 +44,8 @@ To migrate off of a pre-existing Redis instance.
 | host | The IP of the target Redis address or the ClusterIP of a pre-existing Kubernetes Service targeting Redis pods. | string | true |
 | port | The Port that the target Redis address is listening to. Defaults to 6379. | string | false |
 | allowSentinels | Allow the Operator to also create the specified Sentinel resources and point them to the target Node/Port. By default, the Sentinel resources will not be created when bootstrapping. | bool | false |
+
+<br>
 
 ## EmbddedObjectMetadata
 
@@ -58,6 +62,8 @@ Only fields which are relevant to embedded resources are included.
 More info: http://kubernetes.io/docs/user-guide/labels | map[string]string | false |
 | annotations | Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects.
 More info: http://kubernetes.io/docs/user-guide/annotations | map[string]string | false |
+
+<br>
 
 ## EmbeddedPersistentVolumeClaim
 
