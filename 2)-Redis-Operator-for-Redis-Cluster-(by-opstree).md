@@ -58,11 +58,11 @@ Redis Operator가 지원하는 기능으로 다음과 같은 것들이 있습니
 
 ✅  ***Prometheus Operator 설치와 소개는 아래 링크를 참조하세요.***
 
-[Prometheus Operator for Beginner](https://www.notion.so/Prometheus-Operator-for-Beginner-18b4a0914d7a40c9b73997e46b12d27d)
+[Prometheus Operator for Beginner](https://awx.notion.site/Prometheus-Operator-for-Beginner-18b4a0914d7a40c9b73997e46b12d27d)
 
 ✅ ***MetalLB 설치와 소개는 아래 링크를 참조하세요.***
 
-[MetalLB](https://www.notion.so/MetalLB-f62393da26e64c9799330bfced1771c6)
+[MetalLB](https://awx.notion.site/MetalLB-f62393da26e64c9799330bfced1771c6)
 
 &nbsp;
 
