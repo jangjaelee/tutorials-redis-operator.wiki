@@ -258,7 +258,13 @@ redisfailover.databases.spotahome.com/redisfailover created
 
 &nbsp;
 
-## Step 4. Redis Sentinel Failover Testing
+## Step 4. Redis HA(High Availability) with HAProxy
+
+![Redis-Operator_architecture_spotahome_with_HAProxy.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/Redis-Operator_architecture_spotahome_with_HAProxy.png)
+
+&nbsp; 
+
+## Step 5. Redis Sentinel Failover Testing
 
 &nbsp;
 
@@ -284,6 +290,7 @@ redisfailover.databases.spotahome.com/redisfailover created
 - Redis Operator for Kubernetes [[링크]](https://product.spotahome.com/redis-operator-for-kubernetes-released-9c6775e7da9b)
 - Our failure story with Redis operator for K8s [[링크]](https://medium.com/flant-com/redis-kubernetes-operator-and-data-analysis-tools-afce55b02123)
 - Redis Bootstrapping [[링크]](https://www.youtube.com/watch?v=3omXgniiVLg)
+- Redis Sentinel Failover Testing [[링크]](https://jhdatabase.tistory.com/6)
 
 ##
 
