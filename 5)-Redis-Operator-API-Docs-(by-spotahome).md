@@ -273,7 +273,7 @@ SentinelSettings defines the specification of the sentinel cluster.
 | podAnnotations | By default, no pod annotations will be applied to Redis nor Sentinel pods. More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-annotations.yaml | map[string]string | false |
 | serviceAnnotations | By default, no service annotations will be applied to the Redis nor Sentinel services. More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-annotations.yaml | map[string]string | false |
 | exporter | RedisExporter defines the specification for the redis exporter. | SentinelExporter | false |
-| configCopy | SentinelConfigCopy defines the specification for the sentinel exporter. | SentinelConfigCopy |  |
+| configCopy | SentinelConfigCopy defines the specification for the sentinel exporter. | SentinelConfigCopy | false |
 | hostNetwork | Host networking requested for this pod. Use the host's network namespace. If this option is set, the ports that will be used must be specified. Default to false. | bool | false |
 | dnsPolicy | DNSPolicy defines how a pod's DNS will be configured. | corev1.DNSPolicy | false |
 | priorityClassName | Priority class assigned to the Pods. | string |  |
