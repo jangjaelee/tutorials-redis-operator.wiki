@@ -707,7 +707,7 @@ Prometheus UI(Dashboard)에서 ServiceMonitor에 의해 scrap 되고 있는 Prom
 
 &nbsp;
 
-## Step 4. Redis HA(High Availability) with HAProxy (작성)
+## Step 4. Redis HA(High Availability) with HAProxy (작성중)
 
 ![Redis-Operator_architecture_spotahome_with_HAProxy.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/Redis-Operator_architecture_spotahome_with_HAProxy.png)
 
@@ -738,6 +738,7 @@ Prometheus UI(Dashboard)에서 ServiceMonitor에 의해 scrap 되고 있는 Prom
 ***Redis Operator v1.1.1***을 테스트 하면서 발견한 bug 들을 발견하였으며, Product 환경에서 사용하기에 어려울 정도의 이슈로 이것의 도입을 고려하고 있다면 다음의 것들이 해결된 후 도입을 권장합니다.
 
 &nbsp;
+<br>
 
 ## Official Website
 
