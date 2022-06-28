@@ -181,7 +181,7 @@ RedisSettings defines the specification of the redis cluster.
 | image | Image is the redis container image. | string | true |
 | imagePullPolicy | Image pull policy. One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images#updating-images | corev1.PullPolicy | true |
 | imagePullSecrets | An optional list of references to secrets in the same namespace to use for pulling redis images from registries see http://kubernetes.io/docs/user-guide/images#specifying-imagepullsecrets-on-a-pod | []corev1.LocalObjectReference | false |
-| replicas | Total number of non-terminated pods targeted by this Redis statefulset (their labels match the selector). |  |  |
+| replicas | Total number of non-terminated pods targeted by this Redis statefulset (their labels match the selector). | int32 | false |
 | resources | Compute Resources required by this container. | corev1.ResourceRequirements | false |
 | customConfig | It is possible to configure both Redis and Sentinel. This is done with the customConfig option inside their spec. It is a list of configurations and their values. More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-config.yaml | []string | false |
 | customCommandRenames | RedisCommandRename defines the specification of a "rename-command" configuration option. | []RedisCommandRename | false |
@@ -261,7 +261,7 @@ SentinelSettings defines the specification of the sentinel cluster.
 | image | Image is the redis container image. | string | true |
 | imagePullPolicy | Image pull policy. One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images#updating-images | corev1.PullPolicy | true |
 | imagePullSecrets | An optional list of references to secrets in the same namespace to use for pulling redis images from registries see http://kubernetes.io/docs/user-guide/images#specifying-imagepullsecrets-on-a-pod | []corev1.LocalObjectReference | false |
-| replicas | Total number of non-terminated pods targeted by this Redis statefulset (their labels match the selector). |  |  |
+| replicas | Total number of non-terminated pods targeted by this Redis statefulset (their labels match the selector). | int32 | false |
 | resources | Compute Resources required by this container. | corev1.ResourceRequirements | false |
 | customConfig | It is possible to configure both Redis and Sentinel. This is done with the customConfig option inside their spec. It is a list of configurations and their values. More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-config.yaml | []string | false |
 | command | By default, redis and sentinel will be called with the basic command, giving the configuration file. More info: https://github.com/spotahome/redis-operator/blob/master/example/redisfailover/custom-command.yaml | []string | false |
