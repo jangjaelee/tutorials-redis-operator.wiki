@@ -497,7 +497,7 @@ servicemonitor.monitoring.coreos.com/redis-operator   2m
 
 그리고 Prometheus에서 redis-operator의 Target을 확인하면 `‘404 Not Found’` error 메세지가 출력된다.
 
-![Redis_Operator_metrics.png](Redis%20Operator%20for%20Redis%20Sentinel%20(by%20spotahome)%20(%2016cd17640d104809b678ff76c550b34d/Redis_Operator_metrics.png)
+![Redis_Operator_metrics.png](https://raw.githubusercontent.com/jangjaelee/tutorials-redis-operator/main/img/Redis_Operator_metrics.png)
 
 *그래서 github의  issues를 찾아보니 https://github.com/spotahome/redis-operator/issues/367에서 metrics server에 작동하지 않는 이슈를 확인할 수 있었고 v1.1.x 이후부터 metrics server에 대한 소스코드 변경 있으면서 동작을 안하고 있지만 한달이 넘게 big fix가 진행되지 않는 것 같다.*
 
