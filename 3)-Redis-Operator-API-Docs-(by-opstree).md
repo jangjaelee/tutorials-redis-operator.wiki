@@ -281,7 +281,7 @@ TLS Configuration for redis instances. [https://redis.io/docs/manual/security/en
 
 - Website
     - [https://ot-container-kit.github.io/redis-operator/](https://ot-container-kit.github.io/redis-operator/)
-    - Legacy Webshite [[링크]](https://docs.opstreelabs.in/redis-operator/)
+    - Legacy Website [[링크]](https://docs.opstreelabs.in/redis-operator/)
     - example
         - [https://github.com/OT-CONTAINER-KIT/redis-operator/tree/master/example](https://github.com/OT-CONTAINER-KIT/redis-operator/tree/master/example)
 - GitHub
