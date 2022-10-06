@@ -1084,7 +1084,7 @@ Master 노드가 다운되면 gassip protocol을 이용해 redis 상태를 확�
 
 - Website
     - [https://ot-container-kit.github.io/redis-operator/](https://ot-container-kit.github.io/redis-operator/)
-    - Legacy Webshite [[링크]](https://docs.opstreelabs.in/redis-operator/)
+    - Legacy Website [[링크]](https://docs.opstreelabs.in/redis-operator/)
     - example
         - [https://github.com/OT-CONTAINER-KIT/redis-operator/tree/master/example](https://github.com/OT-CONTAINER-KIT/redis-operator/tree/master/example)
 - GitHub
